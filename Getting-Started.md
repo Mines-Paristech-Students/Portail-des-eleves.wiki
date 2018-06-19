@@ -7,15 +7,14 @@ Start here for setting up the project and to learn the workflow we try to keep h
 To start running this project you will first need to clone this repository locally:
 `git clone https://github.com/Mines-Paristech-Students/Portail-des-eleves.git`
 
-The dependencies are:
+You then need to set up :
 - A Postgres server running locally
-- An up to date python environment (no python 2) with Django 2.0.x
-- A lot of pip dependencies (this is not very clear so far and this part need improvement)
+- An up to date python environment (no python 2) with Django 2.0.x, and all necessary `pip` dependencies
 
 ### Postgres
-Note: If you're using a Mac and want an easy app for using postgres, you can check out https://postgresapp.com/
+Note : If you're using a Mac and want an easy app for using postgres, you can check out https://postgresapp.com/.
 
-First of all install postgres from this link https://www.postgresql.org/download/
+First of all install postgres from this link : https://www.postgresql.org/download/.
 Once this is done you will want to create a simple database, and create an user for.
 
 To do so, go into a postgres terminal using `psql` from the command line and run the following commands.
@@ -28,19 +27,32 @@ CREATE DATABASE portail OWNER root;
 And that's it, you're all set. You can exit from the postgres cli using `\q`
 
 ### An up to date python environment
-Make sure to have a fairly up to date version of python (let's say > 3.5) and make sure this is what is called when running `python` from the command line.
-We'll create a virtualenv for this project.
+Make sure to have a fairly up to date version of python (3.6 or newer) and make sure this is what is called when running `python` from the command line (you can use `python --version`).
 
-First choose a folder for this virtualenv, mine will be `~/.venv/portail/` and run the commands
+[Pipenv](https://docs.pipenv.org/) will help us to set up a virtualenv for this project and install all the dependencies needed. It combines `pip` and `virtualenv` by automatically installing and updating the dependencies specified in a file named `Pipfile` (a replacement of `requirements.txt`). Missing dependencies can be installed using `pipenv install <package>`, which basically updates the `Pipfile` and runs `pip` to install the package.
 
+You first need to install `pipenv` if you don't already have it
 ```
-python -m venv YOUR_VENV_FOLDER
-source YOUR_VENV_FOLDER/bin/activate
+pip install pipenv
 ```
 
-If you're on a windows computer, I think there is `.bat` file you can run in this YOUR_VENV_FOLDER.
+Inside the project directory, install the dependencies already specified in the `Pipfile`
+```
+cd PATH/TO/PROJECT/Portail-des-eleves/
+pipenv install
+```
 
-You can try running the app by using `python Portail-des-eleves/manage.py runserver` but you'll see errors. If you see that a dependencie is missing, feel free to install it using `pip install XXX` inside your virtual environment.
+You may now activate the Pipenv shell by running
+```
+pipenv shell
+```
+
+Inside this virtualenv, you should now be able to get the app running with `python manage.py runserver`.
+
+### Last Django settings
+The last command probably showed warnings about migrations to apply. You need to apply them : `python manage.py migrate`.
+
+To login to the django admin interface, you need a super user in the database. Use `python manage.py createsuperuser`.
 
 ### Fixing errors
 If you chose another database, user or password for postgres you will need to update your `backend/settings.py` file accordingly. Also check the port number on which postgres is running.
