@@ -22,7 +22,11 @@ To do so, go into a postgres terminal using `psql` from the command line and run
 ```
 CREATE USER root WITH PASSWORD 'password';
 CREATE DATABASE portail OWNER root;
+ALTER USER root WITH SUPERUSER; # Grants all rights to root so as to run tests
+
 ```
+
+(Note: maybe it's not necessary to grant super user rights be it works, if anybody finds something less brutal it's great)
 
 And that's it, you're all set. You can exit from the postgres cli using `\q`
 
@@ -96,4 +100,3 @@ Now you're very confident, what you've worked on is amazing so you create a pull
 Yet please wait enough time for anyone else interested in your work to give you feedback. This part means that you can approve someone PR and you need to be cautious when doing so.
 
 Merge your branch to prod, this will also trigger a pipeline on gitlab, if all the tests are successful you will have the ability to deploy the latest version to the production server (not done yet). This will be a one click and you will see directly your changes on the real website.
-
