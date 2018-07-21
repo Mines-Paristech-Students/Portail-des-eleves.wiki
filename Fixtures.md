@@ -9,4 +9,4 @@ Fixtures are written in the `/fixtures` folder of each application. To add fixtu
 **For users fixtures**
 
 So as allow people to easily use every account in dev mode, the password should be the same for everyone.
-Let's choose something easy to remember : "password". Since in the fixtures one don't fill the plain password but the hash, I'll give you it know, it's **pbkdf2_sha256$100000$tos6gO0V3tNL$Vd14vNq3N5MwGX6TsvBV0RW+DQzGpy3OGfKqCtL3kls=**
+Let's choose something easy to remember : "password". Since in the fixtures one don't fill the plain password but the hash, you can note it somewhere : **pbkdf2_sha256$100000$tos6gO0V3tNL$Vd14vNq3N5MwGX6TsvBV0RW+DQzGpy3OGfKqCtL3kls=**
