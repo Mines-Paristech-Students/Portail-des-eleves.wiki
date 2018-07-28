@@ -13,6 +13,7 @@ You then need to set up :
 
 ### Postgres
 Note : If you're using a Mac and want an easy app for using postgres, you can check out https://postgresapp.com/.
+Postgres does not come with an integrated database navigator such as PhpMyAdmin for MySQL. You'll have to install your own database browser such as DataGrip (paid but free for students)
 
 First of all install postgres from this link : https://www.postgresql.org/download/.
 Once this is done you will want to create a simple database, and create an user for.
