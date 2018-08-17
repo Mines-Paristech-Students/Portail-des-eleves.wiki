@@ -59,6 +59,15 @@ The last command probably showed warnings about migrations to apply. You need to
 
 To login to the django admin interface, you need a super user in the database. Use `python manage.py createsuperuser`.
 
+### Angular set-up
+On the frontend side, you need to install all the required dependencies (specified in`package.json`).
+```
+cd frontend/
+npm install
+```
+
+You can then run the app with `ng serve`.
+
 ### Fixing errors
 If you chose another database, user or password for postgres you will need to update your `backend/settings.py` file accordingly. Also check the port number on which postgres is running.
 
