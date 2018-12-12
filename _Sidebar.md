@@ -4,10 +4,10 @@
 * [[Setting up the project locally]]
 * [[Development Workflow]]
 ### How it works
-#### API
-* [[API Request]]
-* [[Server side API management]]
-#### Styling
-* [[Design guidelines]]
-#### Other
-* [[Fixtures]]
+* API
+  * [[API Request]]
+  * [[Server side API management]]
+* Styling
+  * [[Design guidelines]]
+* Other
+  * [[Fixtures]]
