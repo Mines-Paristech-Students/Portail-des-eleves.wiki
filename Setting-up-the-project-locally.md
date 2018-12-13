@@ -1,16 +1,18 @@
 Welcome to the very first page of the wiki ! Start here for setting up the project and to learn the workflow we try to keep here.
 
-To start running this project you will first need to clone this repository locally:
+To start running this project you will first need to clone this repository locally
+
 ```
 git clone https://github.com/Mines-Paristech-Students/Portail-des-eleves.git
 ```
 
 You then need to set up :
-- A Postgres server running locally
-- An up to date python environment (no python 2) with Django 2.0.x, and all necessary `pip` dependencies
+- The database : a Postgres server running locally
+- The backend : an up to date python environment (no python 2) with Django 2.0.x, and all necessary `pip` dependencies
+- The frontend
 
-## Postgres
-Note : If you're using a Mac and want an easy app for using postgres, you can check out https://postgresapp.com/.
+## Database : Postgres
+> If you're using a Mac and want an easy app for using postgres, you can check out https://postgresapp.com/.
 Postgres does not come with an integrated database navigator such as PhpMyAdmin for MySQL. You'll have to install your own database browser such as DataGrip (paid but free for students) or the PyCharm database tools.
 
 First of all install postgres from this link : https://www.postgresql.org/download/.
@@ -29,18 +31,13 @@ ALTER USER root WITH SUPERUSER; # Grants all rights to root so as to run tests
 
 And that's it, you're all set. You can exit from the postgres cli using `\q`
 
-## An up to date python environment
+## Backend
+### An up to date python environment
 Make sure to have a fairly up to date version of python (3.6 or newer) and make sure this is what is called when running `python` from the command line (you can use `python --version`).
 
-[Pipenv](https://docs.pipenv.org/) will help us to set up a virtualenv for this project and install all the dependencies needed. It combines `pip` and `virtualenv` by automatically installing and updating the dependencies specified in a file named `Pipfile` (a replacement of `requirements.txt`). Missing dependencies can be installed using `pipenv install <package>`, which basically updates the `Pipfile` and runs `pip` to install the package.
-
-You first need to install `pipenv` if you don't already have it
+We'll use Pipenv for dependencies management (more details in [[Environment and dependencies]]). Install it and install the project dependencies specified in the Pipfile
 ```
 pip install pipenv
-```
-
-Inside the project directory, install the dependencies already specified in the `Pipfile`
-```
 cd PATH/TO/PROJECT/Portail-des-eleves/
 pipenv install
 ```
@@ -50,15 +47,16 @@ You may now activate the Pipenv shell by running
 pipenv shell
 ```
 
-Inside this virtualenv, you should now be able to get the app running with `python manage.py runserver`.
+Inside this virtualenv, you should now be able to get the backend running with `python manage.py runserver`.
 
-## Last Django settings
+### Last Django settings
 The last command probably showed warnings about migrations to apply. You need to apply them : `python manage.py migrate`.
 
 To login to the django admin interface, you need a super user in the database. Use `python manage.py createsuperuser`.
 
-## Angular set-up
+## Frontend : Angular set-up
 On the frontend side, you need to install all the required dependencies (specified in`package.json`).
+
 ```
 cd frontend/
 npm install
@@ -68,7 +66,7 @@ You can then run the app with `ng serve`.
 
 ## In the end
 
-You should be able to access the Django API through localhost:8000 (useful to test the API) and the angular server though localhost:4200.
+You should be able to access the Django API through `localhost:8000` (useful to test the API) and the angular server though `localhost:4200`.
 
 ## Fixing errors
 If you chose another database, user or password for postgres you will need to update your `backend/settings.py` file accordingly. Also check the port number on which postgres is running.
