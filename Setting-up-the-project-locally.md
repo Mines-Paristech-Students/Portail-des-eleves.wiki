@@ -66,5 +66,9 @@ npm install
 
 You can then run the app with `ng serve`.
 
+## In the end
+
+You should be able to access the Django API through localhost:8000 (useful to test the API) and the angular server though localhost:4200.
+
 ## Fixing errors
 If you chose another database, user or password for postgres you will need to update your `backend/settings.py` file accordingly. Also check the port number on which postgres is running.
