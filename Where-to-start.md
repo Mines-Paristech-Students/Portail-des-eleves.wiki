@@ -1,4 +1,4 @@
-If you're new to web development, it may be useful to spend some time learning basics before diving right into this project !
+If you're new to web development, it may be useful to spend some time learning basics before diving right into this project ! There may be a lot a new concepts here, so don't panic if you feel overwhelmed, just go step by step 😉
 
 ## Overall structure
 
