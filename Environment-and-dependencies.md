@@ -15,7 +15,7 @@ cd PATH/TO/PROJECT/Portail-des-eleves/
 pipenv install
 ```
 
-### Utilisation
+### Use
 
 You may now activate the Pipenv shell by running
 ```
