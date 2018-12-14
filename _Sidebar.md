@@ -17,6 +17,6 @@
   * [[Design guidelines]]
 
 #### Development and deployment workflow
-* [[Git branches]] (work in progress, currently [[Development workflow]])
+* [[Git workflow]] (work in progress, currently [[Development workflow]])
 * [[Tests]]
 * [[Project management]] (issues, PR, reviews)
