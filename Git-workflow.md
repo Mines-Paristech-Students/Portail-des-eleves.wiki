@@ -6,6 +6,8 @@ We'll have 3 types of branches
 * the **branch `staging`** can be seen as a branch for testing. It powers a test server and if you need to test a new feature in this online environment (e.g. local environment not sufficient), you can merge on this branch to test your feature. Once everything seems good, you can create a PR (pull request) to merge on the branch `master` !
 * the **features branches**. Each time you want to develop a new feature (e.g. improve a page layout, add stats for polls, etc), you want to do it on a **new branch** based on the `master` branch. Once you're done and everything works fine on your local environment, just push it and it will trigger the test pipeline. You can then make your PR to merge into `master` or `staging`.
 
+Note that features branches should not be re
+
 
 ## Workflow
 You have 2 choices to work with git : command line or GUI. If you want to go with a GUI, there a several desktop clients, but PyCharm handles it very well on its own ([link](https://www.jetbrains.com/help/pycharm/using-git-integration.html)).
@@ -36,16 +38,18 @@ You will be inside a vim editor with the list of all the commits you've made. Yo
 
 All done ? Your code still works locally ? Then go forward and push your branch.
 ```
-git push origin florian/my_awesome_feature_number_1
+git push -u origin florian/my_awesome_feature_number_1
 ```
-(note : probably doesn't work without write access...)
+or just `git push` if you already pushed once to this feature branch.
 
-This will trigger a pipeline in gitlab (if you're not already invited please ping Alexandre or Florian in the slack channel), a few tests will be run to make sure that things will work correctly. Then on the pipeline there will be a button to merge to staging in one-click (not done yet). 
+> In order to push your feature branch to the Portail-des-eleves repository, you'll need write access ! Please ask any of the MinT admins to add you to the team of collaborators (Github team `MinT`)
 
-Once the process will be in place, this button will merge your code on the staging branch and will deploy it to a remote server for you to try it in real condition.
+This will trigger a pipeline in gitlab (if you're not already invited please ping an admin in the slack channel), a few tests will be run to make sure that things will work correctly. 
+
+Then, if you need more tests, on the pipeline there will be a button to merge to staging in one-click (not done yet). Once the process will be in place, this button will merge your code on the staging branch and will deploy it to a remote server for you to try it in real condition.
 
 ### Going to prod
-Now you're very confident, what you've worked on is amazing so you create a pull request (into branch `master`). This will automatically send a message in slack for someone to review you. Anyone (other than you) can approve the pull request and one approval mean that you can merge your branch to prod.
-Yet please wait enough time for anyone else interested in your work to give you feedback. This part means that you can approve someone PR and you need to be cautious when doing so.
+Now you're very confident, what you've worked on is amazing so you create a pull request (into branch `master`). This will automatically send a message in slack for someone to review you. Anyone (other than you) can approve the pull request, and one approval is required to merge into prod.
+So please wait enough time for anyone else interested in your work to give you feedback. This part means that you can approve someone PR and you need to be cautious when doing so.
 
-Merge your branch to prod, this will also trigger a pipeline on gitlab, if all the tests are successful you will have the ability to deploy the latest version to the production server (not done yet). This will be a one click and you will see directly your changes on the real website.
+Once your PR is reviewed and approved, any member of the team `MinT-admins` can merge your branch to prod. This will also trigger a pipeline on gitlab, if all the tests are successful you will have the ability to deploy the latest version to the production server (not done yet). This will be a one click and you will see directly your changes on the real website.
