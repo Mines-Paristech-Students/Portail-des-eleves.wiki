@@ -52,4 +52,6 @@ Then, if you need more tests, on the pipeline there will be a button to merge to
 Now you're very confident, what you've worked on is amazing so you create a pull request (into branch `master`). This will automatically send a message in slack for someone to review you. Anyone (other than you) can approve the pull request, and one approval is required to merge into prod.
 So please wait enough time for anyone else interested in your work to give you feedback. This part means that you can approve someone PR and you need to be cautious when doing so.
 
-Once your PR is reviewed and approved, any member of the team `MinT-admins` can merge your branch to prod. This will also trigger a pipeline on gitlab, if all the tests are successful you will have the ability to deploy the latest version to the production server (not done yet). This will be a one click and you will see directly your changes on the real website.
+Once your PR is reviewed and approved, any member of the team `MinT-admins` can merge your branch to prod. This will also trigger a pipeline on gitlab, if all the tests are successful they will have the ability to deploy the latest version to the production server (not done yet). This will be a one click and you will see directly your changes on the real website.
+
+Also, don't forget to delete your branch once it's done !
