@@ -24,7 +24,6 @@ To do so, go into a postgres terminal using `psql` from the command line and run
 CREATE USER root WITH PASSWORD 'password';
 CREATE DATABASE portail OWNER root;
 ALTER USER root WITH SUPERUSER; # Grants all rights to root so as to run tests
-
 ```
 
 (Note: maybe it's not necessary to grant super user rights be it works, if anybody finds something less brutal it's great)
