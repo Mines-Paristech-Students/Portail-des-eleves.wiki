@@ -67,8 +67,6 @@ Inside this virtualenv, you should now be able to get the backend running with `
 ### Last Django settings
 The last command probably showed warnings about migrations to apply. You need to apply them : `python manage.py migrate`.
 
-To login to the django admin interface, you need a super user in the database. Use `python manage.py createsuperuser`.
-
 ## Frontend : Angular set-up
 On the frontend side, you need to install all the required dependencies (specified in`package.json`).
 
