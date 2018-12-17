@@ -62,10 +62,10 @@ You may now activate the Pipenv shell by running
 pipenv shell
 ```
 
-Inside this virtualenv, you should now be able to get the backend running with `python manage.py runserver`.
+Inside this virtualenv, you should now be able to get the backend running with `python manage.py runserver`
 
 ### Last Django settings
-The last command probably showed warnings about migrations to apply. You need to apply them : `python manage.py migrate`.
+The last command probably showed warnings about migrations to apply. You need to apply them : `python manage.py migrate`
 
 ## Frontend : Angular set-up
 On the frontend side, you need to install all the required dependencies (specified in`package.json`).
@@ -75,11 +75,11 @@ cd frontend/
 npm install
 ```
 
-You can then run the app with `ng serve`.
+You can then run the app with `ng serve`
 
 ## In the end
 
-You should be able to access the Django API through `localhost:8000` (useful to test the API) and the angular server though `localhost:4200`.
+You should be able to access the Django API through `localhost:8000` (useful to test the API) and the angular server though `localhost:4200`
 
 ## Fixing errors
 If you chose another database, user or password for postgres you will need to update your `backend/settings.py` file accordingly. Also check the port number on which postgres is running.
