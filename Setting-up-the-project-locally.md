@@ -18,7 +18,23 @@ Postgres does not come with an integrated database navigator such as PhpMyAdmin 
 First of all install postgres from this link : https://www.postgresql.org/download/.
 Once this is done you will want to create a simple database, and create an user for.
 
+> On Windows, you first need to add psql CLI tools to the PATH.
+> Navigate to
+> ```
+> Control Panel
+>  All Control Panel Items
+>     System
+>       Advanced System Settings
+>         Environment Variables
+>           from the System Variables box select "PATH"
+>               Edit...
+> ```
+> and add `C:\Program Files\PostgreSQL\9.2\bin` and `C:\Program Files\PostgreSQL\9.2\lib` (replace 9.2 with your version).
+
 To do so, go into a postgres terminal using `psql` from the command line and run the following commands.
+On Windows, you'll need to type `psql -U postgres -h localhost`. You'll be prompted a password, enter the one you entered during Postgres installation.
+
+Then, once in the psql invite (there will be a `postgres=#` at the start of each line, or something like that)
 
 ```
 CREATE USER root WITH PASSWORD 'password';
