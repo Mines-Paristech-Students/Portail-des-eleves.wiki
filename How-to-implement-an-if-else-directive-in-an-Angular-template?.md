@@ -6,7 +6,7 @@
 </div>
 ```
 
-However, sometimes, you will want to implement an if/else clause. One way to achieve it is by adding a new `*ngIf` negating the condition:
+However, sometimes, you will want to implement an if/else directive. One way to achieve it is by adding a new `*ngIf` negating the condition:
 
 ```html
 <div *ngIf="loggedIn">
@@ -36,7 +36,7 @@ However, this is not very readable (the single `!` is easily missed), and with a
 </ng-template>
 ```
 
-Now, the condition is really clear, and the code is well subdivided, making it easier to understand.
+Now, the condition is really clear, and the code is well subdivided, making it easier to understand. Note: there does not seem to be an if/else if/else directive in Angular.
 
 [The docs for `*ngIf`.](https://angular.io/api/common/NgIf#description)
 
