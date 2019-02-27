@@ -46,6 +46,8 @@ ALTER USER root WITH SUPERUSER; # Grants all rights to root so as to run tests
 
 And that's it, you're all set. You can exit from the postgres cli using `\q`
 
+> If you have trouble with migrations and you want to reset completely, you can remove the database with `DROP DATABASE portail` and re-do the steps above.
+
 ## Backend
 ### An up to date python environment
 Make sure to have a fairly up to date version of python (3.6 or newer) and make sure this is what is called when running `python` from the command line (you can use `python --version`).
