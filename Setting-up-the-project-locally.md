@@ -66,7 +66,8 @@ pipenv shell
 
 Finally install the project dependencies `pip install -r requirements.txt`
 
-Inside this virtualenv, you should now be able to get the backend running with `python manage.py runserver`
+Inside this virtualenv, you should now be able to get the backend running with 
+```python manage.py runserver```
 
 ### Lastest Django settings
 The last command probably showed warnings about migrations to apply. You need to apply them : `python manage.py migrate`
