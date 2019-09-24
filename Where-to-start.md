@@ -16,3 +16,5 @@ You'll find more information and tutorials on the official websites, and Mozilla
 If you don't know what **git** is, you might want to have a look [here](https://guides.github.com/introduction/git-handbook/) for an introduction, [here](https://linuxacademy.com/blog/linux/git-terms-explained/) for an explanation of the terms, and [here](http://rogerdudler.github.io/git-guide/index.fr.html) for a recap of important commands. And mind the distinction with GitHub !
 
 If you don't know what IDE to use, PyCharm is a good choice (Professional license is free for students and Community Edition is free and open source).
+
+In order to keep the code well formatted, please use [Black](https://github.com/psf/black#installation-and-usage). You can configure it with any IDE to run it on save.
