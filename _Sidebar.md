@@ -1,7 +1,7 @@
 # Table of contents
 * [[Home]]
 #### Getting Started
-* [[Where to start]]
+* [[For beginners: know what you don't know]]
 * [[Setting up the project locally]]
 
 #### How it works
