@@ -14,7 +14,6 @@
   * [[API Request]]
   * [[Server side API management]]
 * Frontend
-  * [[How to implement an if else directive in an Angular template]]
 * Styling
   * [[Design guidelines]]
 
