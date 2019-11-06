@@ -54,7 +54,7 @@ python -m venv venv
 
 Then, activate the virtual environment: use `source venv/bin/activate` on Mac or Linux, `venv\Scripts\activate.bat` on Windows. There should be a `(venv)` at the beginning of each line in your command prompt.
 
-Finally, install the dependencies with `pip install -r requirements.txt`.`
+Finally, install the dependencies with `pip install -r requirements.txt`.
 
 ### Copy the `.env` file
 Go to `path/to/project/Portail-des-eleves/backend/backend`. There should be a `.env.dist` file. Copy it in the same folder with the name `.env`.
