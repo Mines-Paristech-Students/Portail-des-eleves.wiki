@@ -86,7 +86,7 @@ You can then run the app with `npm run start`
 
 ## In the end
 
-You should be able to access the Django API through `localhost:8000` (useful to test the API) and the React server through `localhost:4200`
+You should be able to access the Django API through `localhost:8000` (useful to test the API) and the React server through `localhost:3000`
 
 ## Fix errors
 If you chose another database, user or password for Postgres, you will need to update your `backend/backend/.env` file accordingly. Also check the port number on which your database is running.
