@@ -11,7 +11,7 @@ You then need to set up:
 - The backend: an up to date python environment with Django 2.0.x, and all necessary `pip` dependencies.
 - The frontend.
 
-## Database: Postgres
+## Create and populate the Postgres database
 > If you're using a Mac and want an easy app for using Postgres, you can check out https://postgresapp.com/.
 
 Postgres does not come with an integrated database navigator such as PhpMyAdmin for MySQL. You'll have to install your own database browser such as DataGrip (paid but free for students) or the PyCharm database tools.
@@ -36,11 +36,17 @@ ALTER USER root WITH SUPERUSER; # Grants all rights to root so as to run tests
 
 (Note: maybe it's not necessary to grant super user rights, if anybody finds something less brutal it's great).
 
-And that's it, you're all set. You can exit from the Postgres CLI using `\q`.
+And that's it, the database has been created. You can exit from the Postgres CLI using `\q`.
 
 > If you want to reset the database completely (for instance after failed migrations), use `DROP DATABASE portail;` and `CREATE DATABASE portail OWNER root;`.
 
-## Backend
+But an empty database is of no use of course, so you'll want to populate it: just run `./cli/create_and_populate_database.bash` in your command line, from the root of the repository. That command is for Linux. If you're using Windows, just type `create_and_populate_database.bat` and hit Enter.
+
+You might see a few lines of red text about missing fixtures: don't worry about them!
+
+You're now all set!
+
+## Installing and running the backend
 
 ### An up to date python environment
 Download and install the most recent version of Python from https://www.python.org (3.7 or newer). In Windows, agree when the Python installer asks you to add Python to the PATH. After installation, if you type `python` from the command line, this should run the version you have just installed.
@@ -65,6 +71,9 @@ Inside the virtual environment, you should now be able to get the backend runnin
 
 The last command probably showed warnings about migrations to apply. Run `python manage.py migrate`.
 
+To check that everything went ok, use your favorite browser to visit: [this link](https://l.messenger.com/l.php?u=http%3A%2F%2Flocalhost%3A8000%2Fapi%2Fv1%2Fauth%2Flogin%2F%3Faccess%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJleHAiOjQ3MjY2MTk4MjEuMzM5MjU5LCJpc3MiOiJzc29fc2VydmVyIiwiYXVkIjoicG9ydGFpbCIsImp0aSI6ImYzMzAxNzg4YWJhMzQxZjVhODI0OWZhYWFjYTBmZjdmIiwidXNlciI6IjE3Ym9jcXVldCJ9.I_iO8hyZXXTPXanrf2tKpUL7gyhwDGT3Hk1NI73tPUHN7LmO_m_RPRvKUtEMlWbkLNOm3JMRCrdAHH8jmQVPrzOxpg81ZafEdmVfOq_QSIycyEj2bmFVLT3YCOx3fCd8nuLWQyXaP8D2lZWJrqsACQOySkks5Sq_iOwqikCbSM3LedVqa8F1h94UCXCwQmCoiuKBmxVu-pIIHxkUbtbvbtb1_y2GSKDRrHel_qJWUtWXyLJVqAOZlk3OGoSIrJEefm8bf5ZC8RF6tgPg-Nl-y0Ti4FfpWDOVXa6oO4o69fyzDvoTyxbcLXGvLMiIWmC8KFaUhwTnyVAirZqqVEpZsw&h=AT3KoQX6O7F73wiFOxCMnAo3WRcCGIJHi3cCdzL9ifybRcCbJxhdMzFrnDrQJgrzF_I_sQFeSLRQFHBquS2xZkoxWvHNGUFD_Rn1QpWImT-ZgzNDqPm4hHakmOjNlXIUYMf1jA). It gives you a cookie that authenticates your use of the API (a _token_).
+
+Now visit [localhost:8000/api/v1](localhost:8000/api/v1). You should now see an ugly Django debugging page entitled `API root`.
 ## Frontend: React
 On the frontend side, you need to install all the required dependencies (specified in `package.json`).
 
