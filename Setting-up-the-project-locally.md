@@ -74,6 +74,11 @@ The last command probably showed warnings about migrations to apply. Run `python
 To check that everything went ok, use your favorite browser to visit: [this link](http://localhost:8000/api/v1/auth/login/?access=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJleHAiOjQ3MjY2MTk4MjEuMzM5MjU5LCJpc3MiOiJzc29fc2VydmVyIiwiYXVkIjoicG9ydGFpbCIsImp0aSI6ImYzMzAxNzg4YWJhMzQxZjVhODI0OWZhYWFjYTBmZjdmIiwidXNlciI6IjE3Ym9jcXVldCJ9.I_iO8hyZXXTPXanrf2tKpUL7gyhwDGT3Hk1NI73tPUHN7LmO_m_RPRvKUtEMlWbkLNOm3JMRCrdAHH8jmQVPrzOxpg81ZafEdmVfOq_QSIycyEj2bmFVLT3YCOx3fCd8nuLWQyXaP8D2lZWJrqsACQOySkks5Sq_iOwqikCbSM3LedVqa8F1h94UCXCwQmCoiuKBmxVu-pIIHxkUbtbvbtb1_y2GSKDRrHel_qJWUtWXyLJVqAOZlk3OGoSIrJEefm8bf5ZC8RF6tgPg-Nl-y0Ti4FfpWDOVXa6oO4o69fyzDvoTyxbcLXGvLMiIWmC8KFaUhwTnyVAirZqqVEpZsw). It gives you a cookie that authenticates your use of the API (a _token_).
 
 Now visit [localhost:8000/api/v1](localhost:8000/api/v1). You should now see an ugly Django debugging page entitled `API root`.
+
+### Use Black
+
+Black is a Python code formatter that we use on this project. Please [read here](https://github.com/psf/black#installation-and-usage) how to use it and make it work with your favorite IDE (it can be configured to be run every time you save a file).
+
 ## Frontend: React
 On the frontend side, you need to install all the required dependencies (specified in `package.json`).
 
