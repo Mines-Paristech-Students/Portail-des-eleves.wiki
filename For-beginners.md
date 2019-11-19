@@ -32,7 +32,7 @@ You should first know about the important distinction between backend and fronte
 
 Sometimes, the backend and the frontend are powered by the same *framework*. However, the most usual configuration is to have them written in two different frameworks, and make them communicate with each other by an API, *created* by the backend and *used* by the frontend.
 
-For instance, the *Portail des élèves* relies on a Django backend (and more specifically the Django REST framework) and a React frontend (with the Tabler UI CSS framework).
+For instance, the *Portail des élèves* relies on a Django backend (and more specifically the Django REST framework) and a React frontend (with the Tabler CSS framework).
 
 As a result, as the backend and the frontend are powered by different programming languages (Python for the backend, TypeScript, HTML and CSS for the frontend), they can actually be developed by completely different teams, the API linking the two parts together. This means that you can choose which one you prefer and stick to it… or become a *full-stack* developer!
 
@@ -87,7 +87,7 @@ You should know about the basic bricks of the Internet: HTML and CSS. Here is a 
 
 Note that we won't be using very advanced HTML in this project, but you should at least be familiar with the basics (headings, images, lists, tables…) to get started.
 
-We will use a CSS framework, [Tabler UI](https://tabler.io/), based on Bootstrap, the most popular CSS framework (look at the Wikipedia article if you don't know what a framework is). In practice, you don't have to be a master of Bootstrap to get started; however, it's better to know some basic CSS (selectors, the most common properties…)
+We will use a CSS framework, [Tabler](https://tabler.io/), based on Bootstrap, the most popular CSS framework (look at the Wikipedia article if you don't know what a framework is). In practice, you don't have to be a master of Bootstrap to get started; however, it's better to know some basic CSS (selectors, the most common properties…)
 
 ### 🗒 TypeScript
 
