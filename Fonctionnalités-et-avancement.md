@@ -93,7 +93,7 @@
 
 <tr>
 <td>Tags</td>
-<td>Système de tags tranversal et disruptif.</td>
+<td>Système de tags transversal et disruptif.</td>
 <td>⌚</td>
 </tr>
 
