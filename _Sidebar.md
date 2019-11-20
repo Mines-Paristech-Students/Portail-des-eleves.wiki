@@ -1,5 +1,7 @@
 # Table of contents
 * [[Home]]
+* [[Fonctionnalités et avancement]]
+
 #### Getting Started
 * [[For beginners]]
 * [[Setting up the project locally]]
