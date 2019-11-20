@@ -86,6 +86,12 @@
 </tr>
 
 <tr>
+<td><em>Petits cours</em></td>
+<td>Proposer et PAPSer des petits cours</td>
+<td>❌</td>
+</tr>
+
+<tr>
 <td>Tags</td>
 <td>Système de tags tranversal et disruptif.</td>
 <td>⌚</td>
