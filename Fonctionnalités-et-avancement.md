@@ -86,7 +86,7 @@
 </tr>
 
 <tr>
-<td><em>Petits cours</em></td>
+<td>Petits cours</td>
 <td>Proposer et PAPSer des petits cours</td>
 <td>❌</td>
 </tr>
