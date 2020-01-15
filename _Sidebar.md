@@ -15,7 +15,7 @@
 * API
   * [[API Request]]
   * [[Server side API management]]
-* Frontend
+* [[Frontend]]
 * Styling
   * [[Design guidelines]]
 
