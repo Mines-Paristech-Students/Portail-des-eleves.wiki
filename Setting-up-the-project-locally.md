@@ -91,7 +91,11 @@ You can then run the app with `npm run start`
 
 ## In the end
 
-You should be able to access the Django API through `localhost:8000` (useful to test the API) and the React server through `localhost:3000`, and **not** `127.0.0.1:3000`
+You should be able to access the Django API through `localhost:8000` (useful to test the API) and the React server through `localhost:3000`, (and **not** `127.0.0.1:3000`, it won't work)
 
 ## Fix errors
 If you chose another database, user or password for Postgres, you will need to update your `backend/backend/.env` file accordingly. Also check the port number on which your database is running.
+
+# Next
+
+Congrats, the code is now running on your computer, you can now [actively contribute to the code](https://github.com/Mines-Paristech-Students/Portail-des-eleves/wiki/Code-workflow)
