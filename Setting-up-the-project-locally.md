@@ -31,6 +31,7 @@ Then, once in the psql invite (there will be a `postgres=#` at the start of each
 ```
 CREATE USER root WITH PASSWORD 'password';
 CREATE DATABASE portail OWNER root;
+CREATE DATABASE portail_message OWNER root;
 ALTER USER root WITH SUPERUSER; # Grants all rights to root so as to run tests
 ```
 
