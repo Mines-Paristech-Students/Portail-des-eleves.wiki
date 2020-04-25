@@ -45,7 +45,7 @@ And that's it, the database has been created. You can exit from the Postgres CLI
 
 > If you want to reset the database completely (for instance after failed migrations), use `DROP DATABASE portail;` and `CREATE DATABASE portail OWNER root;`.
 
-But an empty database is of no use of course, so you'll want to populate it: just run `./cli/create_and_populate_database.bash` in your command line, from the root of the repository. That command is for Linux. If you're using Windows, just type `create_and_populate_database.bat` and hit Enter.
+But an empty database is of no use of course, so you'll want to populate it: just run `./create_and_populate_database.bash` in the `cli` directory in your command line, from the root of the repository. That command is for Linux. If you're using Windows, just type `create_and_populate_database.bat` and hit Enter.
 
 You might see a few lines of red text about missing fixtures: don't worry about them!
 
