@@ -16,7 +16,11 @@ You then need to set up:
 
 Postgres does not come with an integrated database navigator such as PhpMyAdmin for MySQL. You'll have to install your own database browser such as DataGrip (paid but free for students) or the PyCharm database tools.
 
-First of all install Postgres from this link : https://www.postgresql.org/download/. Then, create a simple database and an user for it.
+First of all install Postgres from this link : https://www.postgresql.org/download/. 
+> On Ubuntu, the easiest solution may be to 
+> `sudo apt install postgresql postgresql-contrib`
+
+Then, create a simple database and an user for it.
 
 > On Windows, you first need to add the psql CLI tool to the PATH.  
 > Type `path` into the Start Menu (press the `Windows` button and type `path`), and click on `Edit the system environment variables`.  
