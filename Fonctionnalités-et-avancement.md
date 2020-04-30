@@ -70,7 +70,7 @@
 <tr>
 <td>Sondages</td>
 <td>Les sondages tels qu’on les connaît aujourd’hui.</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
