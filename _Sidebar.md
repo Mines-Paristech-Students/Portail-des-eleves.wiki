@@ -9,7 +9,7 @@
 #### How it works
 * [[Environment and dependencies]]
 * Backend
-  * [[Database management]]
+  * [[Fixtures and database]]
   * [[Django Migrations]]
   * [[Django Admin]]
 * API
