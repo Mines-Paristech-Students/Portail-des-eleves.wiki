@@ -108,3 +108,11 @@ A router allows us to have nice URLs for our Web application; basically, it link
 ### 🖌 React Bootstrap
 
 As said earlier, we use Bootstrap, which comes in [a React version](https://react-bootstrap.github.io/). *No* extra learning is required for using it, it is just a matter of replacing some of your HTML tags by the provided ones.
+
+### ⚡ axios and React Query
+
+We use [axios](https://github.com/axios/axios) to make HTTP requests and [React Query](https://github.com/tannerlinsley/react-query) to cache them.
+
+### ☑ Formik
+
+[Formik](https://jaredpalmer.com/formik/docs/overview) helps us to manage our forms.
