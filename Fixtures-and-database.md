@@ -1,4 +1,4 @@
-To develop and test your features locally, you need to set up a local database that will power the website. You should already have a Postgres database running.
+To develop and test your features locally, you need to set up a local database that will power the website. You should already have a Postgres database running (if not, [read this first](https://github.com/Mines-Paristech-Students/Portail-des-eleves/wiki/Setting-up-the-project-locally#create-and-populate-the-postgres-database)).
 
 We will now take a look at how Django interacts with the database, and how to use Django fixtures to populate the database with fake data, which is very useful for testing a feature.
 
