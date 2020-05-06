@@ -20,6 +20,6 @@
   * [[Design guidelines]]
 
 #### Development and deployment workflow
-* [[Git workflow]]
+* [[Code workflow]]
 * [[Tests]]
 * [[Project management]] (issues, PR, reviews)
