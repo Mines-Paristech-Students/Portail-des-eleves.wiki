@@ -11,7 +11,6 @@
 * Backend
   * [[Fixtures and database]]
   * [[Django Migrations]]
-  * [[Django Admin]]
 * API
   * [[API Request]]
   * [[Server side API management]]
