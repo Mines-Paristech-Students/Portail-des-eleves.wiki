@@ -10,12 +10,10 @@
 * [[Environment and dependencies]]
 * Backend
   * [[Fixtures and database]]
-  * [[Django Admin]]
-* API
-  * [[API Request]]
-  * [[Server side API management]]
+  * [[The admin site|Django Admin]]
+  * [[Create a REST API|Server side API management]]  
 * [[Frontend]]
-* Styling
+  * [[Use a REST API|API Request]]
   * [[Design guidelines]]
 
 #### Development and deployment workflow
