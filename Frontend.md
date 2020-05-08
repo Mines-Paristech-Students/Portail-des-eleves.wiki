@@ -57,4 +57,4 @@ It's pretty much the same thing but in the `routing/global.ts`, except this time
 
 # Submitting a PR
 
-When you submit a PR with frontend code in it, please add screenshots of your code so the reviewer can quickly see the result without running the code on their laptop.
+When you submit a PR with frontend code in it, please include screenshots of the result so the reviewer can get an idea of your work without having to run the code.
