@@ -4,8 +4,8 @@ All the frontend code is located in the `/frontend` folder and most of the usefu
 
 Folders you will frequently use:
 
-* `components`: the components displayed to the user, one folder per app.
-  * `utils`: components which can be reused in the whole website.
+* `components/`: the components displayed to the user, one folder per app.
+  * `utils/`: components which can be reused in the whole website.
 * `routing/`: the routes.
 * `utils/`: functions which can be reused in the whole website (but *not* components).
 
