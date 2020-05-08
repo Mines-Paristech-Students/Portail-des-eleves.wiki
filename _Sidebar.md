@@ -10,7 +10,7 @@
 * [[Environment and dependencies]]
 * Backend
   * [[Fixtures and database]]
-  * [[The admin site|Django Admin]]
+  * [[Django Admin]]
   * [[Create a REST API|Server side API management]]  
 * [[Frontend]]
   * [[Use a REST API|API Request]]
