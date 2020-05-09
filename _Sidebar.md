@@ -12,7 +12,7 @@
   * [[Fixtures and database]]
   * [[Django Admin]]
   * [[Create a REST API|Server side API management]]  
-* [[Frontend]]
+* [[Frontend (overview)|Frontend]]
   * [[Use a REST API|API Request]]
   * [[Design guidelines]]
 
