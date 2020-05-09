@@ -85,7 +85,7 @@ Association routes are almost the same, except a couple small differences.
 
 If you want to add or edit an association route, you should open `routing/associations.ts`. Then, you will see something like this:
 
-```
+```js
 /* Some imports */
 export const routes = association => [
     /* [...] */
