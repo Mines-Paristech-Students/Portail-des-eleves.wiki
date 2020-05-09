@@ -13,6 +13,7 @@
   * [[Django Admin]]
   * [[Create a REST API|Server side API management]]  
 * [[Frontend (overview)|Frontend]]
+  * [[Create a frontend page]]
   * [[Use a REST API|API Request]]
   * [[Design guidelines]]
 
