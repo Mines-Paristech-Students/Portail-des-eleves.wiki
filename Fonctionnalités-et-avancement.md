@@ -68,9 +68,15 @@
 </tr>
 
 <tr>
-<td>Sondages</td>
+<td>[Sondages] Sondages</td>
 <td>Les sondages tels qu’on les connaît aujourd’hui.</td>
 <td>✔</td>
+</tr>
+
+<tr>
+<td>[Sondages] Classement</td>
+<td>Le système de classement est à refaire.</td>
+<td>❌</td>
 </tr>
 
 <tr>
