@@ -100,7 +100,7 @@
 <tr>
 <td><em>Glassdoor</em></td>
 <td>Plateforme d’échange sur les stages et les cours.</td>
-<td>❌</td>
+<td>⌚</td>
 </tr>
 
 <tr>
