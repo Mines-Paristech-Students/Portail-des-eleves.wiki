@@ -14,6 +14,18 @@
 </tr>
 
 <tr>
+<td>[Utilisateurs] Trombinoscope</td>
+<td>Un joli trombinoscope.</td>
+<td>⌚</td>
+</tr>
+
+<tr>
+<td>[Utilisateurs] Profil</td>
+<td>Les profils, tels qu’on les connaît aujourd’hui.</td>
+<td>⌚</td>
+</tr>
+
+<tr>
 <td>[Associations] Page</td>
 <td>Éditeur de pages pour chaque association.</td>
 <td>⌚</td>
