@@ -16,13 +16,13 @@
 <tr>
 <td>[Utilisateurs] Trombinoscope</td>
 <td>Un joli trombinoscope.</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
 <td>[Utilisateurs] Profil</td>
 <td>Les profils, tels qu’on les connaît aujourd’hui.</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
@@ -46,7 +46,7 @@
 <tr>
 <td>[Associations] Événements</td>
 <td>Publication d’événements, possibilité d’indiquer sa participation.</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
@@ -106,7 +106,7 @@
 <tr>
 <td>Petits cours</td>
 <td>Proposer et PAPSer des petits cours</td>
-<td>❌</td>
+<td>⌚</td>
 </tr>
 
 <tr>
