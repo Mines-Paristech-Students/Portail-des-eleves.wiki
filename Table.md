@@ -108,7 +108,7 @@ const { data: users, error, status } = useBetterQuery(
 )
 
 (...)
-``
+```
 
 To integrate the sorting, just transform the `sortings` object with `sortingToApiParameter`:
 ```typescript
