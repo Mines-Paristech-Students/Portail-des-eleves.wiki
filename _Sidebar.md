@@ -16,6 +16,8 @@
   * [[Create a frontend page]]
   * [[Use a REST API|API Request]]
   * [[Design guidelines]]
+  * Components
+    * [[Table]]
 
 #### Development and deployment workflow
 * [[Code workflow]]
