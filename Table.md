@@ -29,7 +29,36 @@ users: User[] = ...
 columns = [
   {
     key: "name",
-    header: "Name"
+    header: "Name",
+  },
+  {
+    key: "type",
+    header: "Type",
+    render: (user) => user.age < 18 ? "Minor" : "Adult",
+  }
+];
+
+return <Table data={users} columns={columns}/>;
+```
+
+## Sorting
+
+Each column in a `Table` may be in three states: unsorted, in ascending order or in descending order. These three states are represented by the `Sorting` enum (respectively `Unsorted`, `Ascending` and `Descending`.
+
+As stated before, the `columns` items accept a `sorting` key which is `undefined` by default. Providing a state holding a `Sorting` value will cause an arrow to appear on the right of the header. Furthermore, the callback provided to `onChangeSorting` will be called when clicking on these arrows. It is thus possible to update the state given to `sorting` and it would look a bit like this.
+
+```typescript
+// Get it somehow.
+users: User[] = ...
+
+const [nameSorting, setNameSorting] = useState(Sorting.Unsorted);
+
+columns = [
+  {
+    key: "name",
+    header: "Name",
+    sorting: nameSorting,
+    onChangeSorting: (newSorting) => setNameSorting(nameSorting),
   },
   {
     key: "type",
@@ -41,11 +70,8 @@ columns = [
 return <Table data={users} columns={columns}/>;
 ```
 
-## Sorting
+Please not that `Table` **does not modify your data**, even when sorting it. In our example, you still have to use `nameSorting` wherever you fetch your data to change `users` accordingly.
+
+### Link to the backend
 
 Django REST Framework supports the ordering of the results (see [`OrderingFilter`](https://www.django-rest-framework.org/api-guide/filtering/#orderingfilter)).
-
-Each column in a `Table` may be in three states: unsorted, in ascending order or in descending order. These three states are represented by the `Sorting` enum (respectively `Unsorted`, `Ascending` and `Descending`.
-
-As stated before, the `columns` items accept a `sorting` key which is `undefined` by default. Giving it a state holding a `Sorting` value will cause an arrow to appear on the right of the header, indicating the sorting, like in the example:
-
