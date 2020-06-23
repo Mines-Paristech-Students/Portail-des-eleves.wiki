@@ -128,7 +128,7 @@ const { data: users, error, status } = useBetterQuery(
 (...)
 ```
 
-And that's it! Now, every time you click on the header of the table, the states inside `sorting` are updated, and thus the query is refetched.
+And that's it! Now, every time you click on the header of the table, the states inside `sorting` are updated and the query is refetched.
 
 ### Mapping
 
@@ -150,7 +150,7 @@ What is inside our `sorting` object exactly? If the object we pass to `useColumn
 
 then `sorting` will have one key, `name`, containing `Sorting.Unsorted`, `Sorting.Ascending` or `Sorting.Descending`. `sortingToApiParameters` will then transform this object into respectively `undefined`, `name` or `-name` (this is the very parameter which will be sent to the backend with the `ordering` key).
 
-What if, for some reason, the GET parameter should not be `name` but something else like `first_name` or `user__name`? One solution would be to change the key in `useColumns`, but this is not always practical if you use the key to specify the property to render. However, you can also specify a `mapping` object to `useColumns`:
+What if, for some reason, the GET parameter should not be `name` but something else like `first_name` or `user__name`? One solution would be to change the key in `useColumns`, but this is not always practical if you use the key to specify the property to render. However, you can also specify a `mapping` object to `sortingToApiParameters`:
 
 ```typescript
 sortingToApiParameter(
@@ -161,7 +161,7 @@ sortingToApiParameter(
 )
 ```
 
-Think about it the next time you need to convert from camelCase to snake_case!
+Now, the GET request will be sent to `/api/v1/users/?ordering=user__name`.
 
 ## Limitations
 
