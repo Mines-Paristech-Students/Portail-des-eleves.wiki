@@ -23,7 +23,7 @@ interface User {
 
 The following creates a two-column table where the first column displays the name of the person and the second column displays “Minor” or “Adult” depending on their age:
 ```typescript
-// Get it somehow.
+// Fetch it somehow.
 users: User[] = ...
 
 columns = [
@@ -48,7 +48,7 @@ Each column in a `Table` may be in three states: unsorted, in ascending order or
 As stated before, the `columns` items accept a `sorting` key which is `undefined` by default. Providing a state holding a `Sorting` value will cause an arrow to appear on the right of the header. Furthermore, the callback provided to `onChangeSorting` will be called when clicking on these arrows. It is thus possible to update the state given to `sorting` and it would look a bit like this.
 
 ```typescript
-// Get it somehow.
+// Fetch it somehow.
 users: User[] = ...
 
 const [nameSorting, setNameSorting] = useState(Sorting.Unsorted);
@@ -63,15 +63,106 @@ columns = [
   {
     key: "type",
     header: "Type",
-    render: (user) => user.age < 18 ? "Minor" : "Adult"
+    render: (user) => user.age < 18 ? "Minor" : "Adult",
   }
 ];
 
 return <Table data={users} columns={columns}/>;
 ```
 
-Please not that `Table` **does not modify your data**, even when sorting it. In our example, you still have to use `nameSorting` wherever you fetch your data to change `users` accordingly.
+Please note that `Table` **does not modify your data**, even when sorting it. In our example, you still have to use `nameSorting` wherever you fetch your data to change `users` accordingly.
 
-### Link to the backend
+Having to keep track of the `Sorting` states manually is a bit cumbersome. This is why `useColumns` was invented. This hook takes an array of objects which keys are the same as `Column`, except that instead of specifying `sorting` and `onChangeSorting`, you just specify a boolean `canSort`. If `true`, the hook will generate the corresponding states and callbacks. It will then return a `Column[]` object ready to be injected into the `columns` prop of `Table`. So the above example is equivalent to:
 
-Django REST Framework supports the ordering of the results (see [`OrderingFilter`](https://www.django-rest-framework.org/api-guide/filtering/#orderingfilter)).
+```typescript
+// Fetch it somehow.
+users: User[] = ...
+
+const { columns, sorting } = useColumns([
+  {
+    key: "name",
+    header: "Name",
+    canSort: true,
+  },
+  {
+    key: "type",
+    header: "Type",
+    render: (user) => user.age < 18 ? "Minor" : "Adult",
+  }
+]);
+
+return <Table data={users} columns={columns}/>;
+```
+
+Note that you also get a `sorting` object containing the `Sorting` states, which are meant to be used in the part of your code which fetches `user`. The next section describes how to use it with the classic REST API.
+
+## Link to the backend
+
+Django REST Framework supports the ordering of the results (see [`OrderingFilter`](https://www.django-rest-framework.org/api-guide/filtering/#orderingfilter)). Let's suppose that we fetch our `User[]` with an URL like `/api/v1/users/?ordering=[param]` where param is `-name` or `name`.
+
+If using `useBetterQuery`, the code certainly looks something like this (we assume that `api.users.list` knows how to deal with keys which are compatible with `toUrlParams`).
+```typescript
+const { data: users, error, status } = useBetterQuery(
+  ["api.users.list", { get_parameter: some_value }],
+  api.users.list
+)
+
+(...)
+``
+
+To integrate the sorting, just transform the `sortings` object with `sortingToApiParameter`:
+```typescript
+const { columns, sorting } = useColumns([ ... ])
+
+const { data: users, error, status } = useBetterQuery(
+  [
+    "api.users.list",
+    {
+      get_parameter: some_value,
+      ordering: sortingToApiParameter(sorting),
+    }
+  ],
+  api.users.list
+)
+
+(...)
+```
+
+And that's it! Now, every time you click on the header of the table, the states inside `sorting` are updated, and thus the query is refetched.
+
+### Mapping
+
+What is inside our `sorting` object exactly? If the object we pass to `useColumns` is the following:
+```typescript
+[
+  {
+    key: "name",
+    header: "Name",
+    canSort: true,
+  },
+  {
+    key: "type",
+    header: "Type",
+    render: (user) => user.age < 18 ? "Minor" : "Adult",
+  }
+]
+```
+
+then `sorting` will have one key, `name`, containing `Sorting.Unsorted`, `Sorting.Ascending` or `Sorting.Descending`. `sortingToApiParameters` will then transform this object into respectively `undefined`, `name` or `-name` (this is the very parameter which will be sent to the backend with the `ordering` key).
+
+What if, for some reason, the GET parameter should not be `name` but something else like `first_name` or `user__name`? One solution would be to change the key in `useColumns`, but this is not always practical if you use the key to specify the property to render. However, you can also specify a `mapping` object to `useColumns`:
+
+```typescript
+sortingToApiParameter(
+  sorting,
+  {
+    name: "user__name",
+  }
+)
+```
+
+Think about it the next time you need to convert from camelCase to snake_case!
+
+## Limitations
+
+* Multi-sorting is not supported by `useColumns`.
