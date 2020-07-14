@@ -34,7 +34,7 @@
 <tr>
 <td>[Associations] Gestion des membres</td>
 <td>Gestion des membres et des rôles.</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
@@ -52,19 +52,19 @@
 <tr>
 <td>[Associations] Bibliothèque</td>
 <td>Plateforme pour prêter des objets.</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
 <td>[Associations] Marché</td>
 <td>Plateforme pour vendre des objets. Gestion des comptes par asso.</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
 <td>[Associations] Galerie média</td>
 <td>Explorateur de fichiers média (photos, vidéos, Vendôme…)</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
@@ -76,7 +76,7 @@
 <tr>
 <td>Chat</td>
 <td>Un chat tel qu’on le connaît aujourd’hui.</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
@@ -112,7 +112,7 @@
 <tr>
 <td>Tags</td>
 <td>Système de tags transversal et disruptif.</td>
-<td>⌚</td>
+<td>✔</td>
 </tr>
 
 <tr>
