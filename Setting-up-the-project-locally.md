@@ -44,7 +44,7 @@ user : root
 password : password
 ```
 
-To shut down the database use `docker-compose down` from the root of the project and `docker-compose up -d` to restart it.
+To shut down the database use `docker-compose down` from your the root of the project and `docker-compose up -d` to restart it.
 
 All the data from the database is saved in the 'volumes' folder.
 
