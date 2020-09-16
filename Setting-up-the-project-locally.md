@@ -11,42 +11,45 @@ You then need to set up:
 - The backend: an up to date python environment with Django 2.0.x, and all necessary `pip` dependencies.
 - The frontend.
 
-## Set-up and populate the Postgres database
+## Create and populate the Postgres database
+> If you're using a Mac and want an easy app for using Postgres, you can check out https://postgresapp.com/.
 
 Postgres does not come with an integrated database navigator such as PhpMyAdmin for MySQL. You'll have to install your own database browser such as DataGrip (paid but free for students) or the PyCharm database tools.
 
-The database will run in a Docker container in order to make the set-up quicker.
+First of all install Postgres from this link : https://www.postgresql.org/download/. 
+> On Ubuntu, the easiest solution may be to 
+> `sudo apt install postgresql postgresql-contrib`
 
-First of all install Postgres and Docker from theese links : 
+Then, create a simple database and an user for it.
 
-Postgres : https://www.postgresql.org/download/
+> On Windows, you first need to add the psql CLI tool to the PATH.  
+> Type `path` into the Start Menu (press the `Windows` button and type `path`), and click on `Edit the system environment variables`.  
+> Click on `Environment Variables`.  
+> From the `System Variables` box select `PATH`, `Edit`, and add `C:\Program Files\PostgreSQL\9.2\bin` and `C:\Program Files\PostgreSQL\9.2\lib` (replace 9.2 with your version).
 
+To do so, go to a Postgres terminal using `psql` from the command line and run the following commands.
+On Windows, you'll need to type `psql -U postgres -h localhost`. You'll be prompted a password, enter the one you entered during Postgres installation.
 
-Docker Desktop : https://www.docker.com/products/docker-desktop
+Then, once in the psql invite (there will be a `postgres=#` at the start of each line, or something like that):
 
-Once done, start Docker Desktop (it should start automatically).
+```
+CREATE USER root WITH PASSWORD 'password';
+CREATE DATABASE portail OWNER root;
+CREATE DATABASE portail_message OWNER root;
+ALTER USER root WITH SUPERUSER; # Grants all rights to root so as to run tests
+```
 
-To set-up the local database, run the docker container from the root of your project with `docker-compose up -d`.
+(Note: maybe it's not necessary to grant super user rights, if anybody finds something less brutal it's great).
 
-But an empty database is of no use of course, so you'll want to populate it: run `sh entrypoint.sh` from `Portail-des-eleves/backend`. 
+And that's it, the database has been created. You can exit from the Postgres CLI using `\q`.
+
+> If you want to reset the database completely (for instance after failed migrations), use `DROP DATABASE portail;` and `CREATE DATABASE portail OWNER root;`.
+
+But an empty database is of no use of course, so you'll want to populate it: just run `./create_and_populate_database.bash` in the `cli` directory in your command line, from the root of the repository. That command is for Linux. If you're using Windows, just type `create_and_populate_database.bat` and hit Enter.
 
 You might see a few lines of red text about missing fixtures: don't worry about them!
 
 You're now all set!
-
-Now you can access the database with this configuration.
-
-```.env
-Host : localhost
-Port : 5432
-database : portail
-user : root
-password : password
-```
-
-To shut down the database use `docker-compose down` from your the root of the project and `docker-compose up -d` to restart it.
-
-All the data from the database is saved in the 'volumes' folder.
 
 ## Installing and running the backend
 
