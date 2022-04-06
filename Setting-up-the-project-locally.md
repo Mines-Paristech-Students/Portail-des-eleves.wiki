@@ -82,10 +82,6 @@ To check that everything went OK, use your favorite browser to visit [this link]
 
 Then visit [`localhost:8000/api/v1`](localhost:8000/api/v1). You should see an ugly Django debugging page entitled `API root`.
 
-### Use Black
-
-Black is a Python code formatter that we use on this project. Please [read here](https://github.com/psf/black#installation-and-usage) how to use it and make it work with your favorite IDE (it can be configured to be run every time you save a file).
-
 ## Frontend: React
 On the frontend side, you need to install all the required dependencies (specified in `package.json`).
 
@@ -102,6 +98,25 @@ You should be able to access the Django API through `localhost:8000` (useful to 
 
 ## Fix errors
 If you chose another database, user or password for Postgres, you will need to update your `backend/backend/.env` file accordingly. Also check the port number on which your database is running.
+
+# Using code formatters 
+
+Your code will never make it to `master` if it isn't properly formatted because of continuous integration checks. Fortunately there are tools so you don't have to worry too much. You should rely on the 3 following
+
+## Black
+
+Black is a Python code formatter that we use on this project. Please [read here](https://github.com/psf/black#installation-and-usage) how to use it and make it work with your favorite IDE. It can be configured to be run every time you save a file.
+
+## Prettier
+
+Prettier is to Javascript/Typescript what Black is to Python. See https://prettier.io/docs/en/install.html for installation instructions (use the npm version). Like Black, it integrates very well with most major IDEs.
+
+## Pre-commit hooks
+
+Pre-commit hooks are local check that will run before you can commit anything and alert you if files are not properly formatted. To install pre commit hooks, see https://pre-commit.com/#install.
+
+Then run ```pre-commit install``` and you are good to go!
+
 
 # Next
 
